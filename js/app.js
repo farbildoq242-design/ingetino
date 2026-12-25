@@ -234,6 +234,7 @@
     if (!primera) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
     primera = false;
   };
+  if (IL.config.formulario) document.querySelector('.pie').insertAdjacentHTML('beforeend', `<p><a href="${esc(IL.config.formulario)}" target="_blank" rel="noopener">Dar mi opinión o avisar de un error</a></p>`);
   window.addEventListener('hashchange', ir);
   ir();
 })();
