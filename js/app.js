@@ -198,14 +198,14 @@
   // ---------- Fuentes ----------
   const fuentes = () => {
     main.innerHTML = `<h1>Fuentes y criterios</h1>
-      <h2>Criterios que usa IngeniaLab</h2><ul class="lista">
+      <h2>Criterios que usa Ingetino</h2><ul class="lista">
       <li>Peso unitario del agua: 9.81 kN/m³. Densidad del agua: 1 g/cm³.</li>
       <li>Se acepta un margen de 0.3 a 3 % según la respuesta, para que el redondeo no te perjudique. El IP debe ser exacto.</li>
       <li>Puedes escribir decimales con punto o con coma.</li>
       <li>SUCS según ASTM D2487, solo para suelos inorgánicos. No incluye AASHTO.</li>
       <li>El mensaje de error dice qué procedimiento lleva a ese número. Puede que hayas llegado por otro camino.</li>
       <li>Los datos de los problemas son inventados y no describen suelos reales.</li>
-      <li>Tu avance se guarda en tu navegador. IngeniaLab no lo envía a ningún servidor.</li></ul>
+      <li>Tu avance se guarda en tu navegador. Ingetino no lo envía a ningún servidor.</li></ul>
       <h2>Fuentes</h2><ul class="fuentes">${Object.keys(curso.fuentes).map(vistaFuente).join('')}</ul>`;
   };
 
@@ -230,7 +230,7 @@
       if (a.getAttribute('href') === activa) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     }
     const h = main.querySelector('h1');
-    document.title = ruta && h ? `${h.textContent} | IngeniaLab` : 'IngeniaLab: practica Mecánica de Suelos I';
+    document.title = ruta && h ? `${h.textContent} | Ingetino` : 'Ingetino: practica Mecánica de Suelos I';
     if (!primera) { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
     primera = false;
   };

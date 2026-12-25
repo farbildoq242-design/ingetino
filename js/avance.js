@@ -1,6 +1,6 @@
 // Avance guardado solo en este navegador. No se envía a ningún servidor.
 (() => {
-  const CLAVE = 'ingenialab.suelos1.v1';
+  const CLAVE = 'ingetino.suelos1.v1';
   const vacio = () => ({ intentos: [], simulacros: [], enCurso: null });
   let datos = vacio();
   let guardaBien = true;

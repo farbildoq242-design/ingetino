@@ -1,4 +1,4 @@
-// Ejecutar desde la carpeta ingenialab:  node --test
+// Ejecutar desde la carpeta ingetino:  node --test
 const test = require('node:test');
 const assert = require('node:assert/strict');
 require('./cargar.js');
